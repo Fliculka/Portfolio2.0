@@ -11,6 +11,7 @@
 #bg {
     background-color: white;
     transition: background-color 0.20s;
+    text-align: center;
 }
 *::selection {
     background-color: #f687b2;
@@ -43,6 +44,7 @@ h2 {
 .firstPage article {
     padding: 7rem 0rem;
     text-align: center;
+    box-sizing: border-box;
 }
 .firstPage h1 {
     font-size: 8rem;
@@ -66,4 +68,69 @@ h2 {
 }
 .firstPage button #sun {
     color: rgb(96, 82, 105);
+}
+.firstPage .floatright {
+    margin-right: 0px;
+}
+
+/* SECOND PAGE
+
+.secondPage {
+    display: inline-flex;
+    overflow: scroll;
+}
+.secondPage .floatright {
+    float: inline-end;
+}
+.secondPage article {
+    padding: 7rem 0rem;
+    text-align: center;
+    box-sizing: border-box;
+}
+.secondPage p {
+    max-width: 50%;
+    margin: auto;
+}
+.secondPage h2 {
+    font-size: 7rem;
+}
+    */
+.secondPage {
+    display: inline-flex;
+    overflow: scroll;
+}
+.secondPage img {
+    float: inline-start;
+    border-radius: 1rem;
+}
+.secondPage article {
+    padding: 7rem 0rem;
+    text-align: center;
+    box-sizing: border-box;
+}
+.secondPage h1 {
+    font-size: 8rem;
+    line-height: 0.7rem;
+}
+.secondPage h2 {
+    font-size: 2rem;
+}
+.secondPage p {
+    max-width: 50%;
+    margin: auto;
+}
+.secondPage button {
+    background-color: #605269;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    color: rgb(246, 135, 178);
+}
+.secondPage button #moon {
+    color: rgb(246, 135, 178);
+}
+.secondPage button #sun {
+    color: rgb(96, 82, 105);
+}
+.secondPage .floatright {
+    margin-right: 0px;
 }
