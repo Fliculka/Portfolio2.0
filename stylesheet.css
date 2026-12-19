@@ -8,6 +8,10 @@
   font-weight: 400;
   font-style: italic;
 }
+#bg {
+    background-color: white;
+    transition: background-color 0.20s;
+}
 *::selection {
     background-color: #f687b2;
     color: #ffffff;
