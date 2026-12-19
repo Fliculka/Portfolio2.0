@@ -1,0 +1,58 @@
+.changa-one-regular {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.changa-one-regular-italic {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+*::selection {
+    background-color: #f687b2;
+    color: #ffffff;
+}
+* {
+    font-family: Cascadia Code;
+    color: #f687b2;
+    text-shadow: 1px 1px #913060;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: Changa One;
+}
+h1 {
+    color: #f687b2;
+    text-shadow: 2px 2px 1px #913060;
+}
+h2 {
+    color: #f687b2;
+    text-shadow: 1px 2px #913060;
+}
+.firstPage {
+    display: inline-flex;
+    overflow: scroll;
+}
+.firstPage img {
+    float: inline-start;
+    border-radius: 1rem;
+}
+.firstPage article {
+    padding: 7rem 0rem;
+    text-align: center;
+}
+.firstPage h1 {
+    font-size: 8rem;
+    line-height: 0.7rem;
+}
+.firstPage h2 {
+    font-size: 2rem;
+}
+.firstPage p {
+    max-width: 50%;
+    margin: auto;
+}
+.firstPage button {
+    background-color: #605269;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
