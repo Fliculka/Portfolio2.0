@@ -16,7 +16,7 @@
     background-color: #f687b2;
     color: #ffffff;
 }
-* {
+body {
     font-family: Cascadia Code;
     color: #f687b2;
     text-shadow: 1px 1px #913060;
@@ -59,4 +59,11 @@ h2 {
     background-color: #605269;
     border-radius: 1rem;
     font-size: 1.5rem;
+    color: rgb(246, 135, 178);
+}
+.firstPage button #moon {
+    color: rgb(246, 135, 178);
+}
+.firstPage button #sun {
+    color: rgb(96, 82, 105);
 }
