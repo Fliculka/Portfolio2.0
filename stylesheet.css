@@ -58,8 +58,9 @@ h2 {
     margin: auto;
 }
 .firstPage button {
+    padding: 0rem 2rem;
     background-color: #605269;
-    border-radius: 1rem;
+    border-radius: 0.8rem;
     font-size: 1.5rem;
     color: rgb(246, 135, 178);
 }
@@ -133,4 +134,11 @@ h2 {
 }
 .secondPage .floatright {
     margin-right: 0px;
+}
+.firstPage, .secondPage {
+    display: inline-flex;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: flex-start;
+    padding: 0rem 0rem 10rem 0rem;
 }
