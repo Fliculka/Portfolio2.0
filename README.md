@@ -6,7 +6,7 @@ here be link
 
 ## README CONTENT
 
-[Motivation](#MOTIVATION)
+<a href= "https://github.com/Fliculka/Portfolio2.0#motivation">
 
 ## MOTIVATION
 
