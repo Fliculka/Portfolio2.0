@@ -2,7 +2,7 @@
 
 ## LINK
 
-here be link
+https://fishydrawer.freedev.app/
 
 ## README CONTENT
 
@@ -15,6 +15,7 @@ here be link
 <a href= "https://github.com/Fliculka/Portfolio2.0#fifth-page">- fifth page</a>
 
 <a href= "https://github.com/Fliculka/Portfolio2.0#how-the-site-looks">How the site looks</a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#dark-mode">- Dark mode</a>
 ## ABOUT
 This project isssss........... MY PORTFOLIO!!!\
 Yes, i have made a portfolio, but it wasn't the best. This isn't an update to the old one, I begun this one completely from scratch, since I never really got attached to the sona / color palette the old one was centered around. It now more fits the "theme" that I use more or less on all socials. 
@@ -52,6 +53,11 @@ Includes examples of my "full rendered" arts and my adoptable designs.
 
 Includes 3 sections about my projects. Each one has a title, lil info section about them and an Itch.io embeds styles somewhat into the color sheme and style as the rest of the page.
 
+## DARK MODE
+
+Yes, it has a dark mode button, THAT WORKS (kinda?)\
+It changes from light bg to dark and back.
+
 ## HOW THE SITE LOOKS
 
 Main page:
@@ -71,3 +77,4 @@ Project section:
 ![Projects](image-5.png)
 ![Project 2](image-6.png)
 ![Project 3](image-7.png)
+
