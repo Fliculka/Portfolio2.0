@@ -7,7 +7,14 @@ here be link
 ## README CONTENT
 
 <a href= "https://github.com/Fliculka/Portfolio2.0#motivation">Motivation </a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#what-the-site-includes">What the site includes </a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#first-page">- first page</a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#second-page">- second page</a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#third-page">- third page</a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#fourth-page">- fourth page</a>
+<a href= "https://github.com/Fliculka/Portfolio2.0#fifth-page">- fifth page</a>
 
+<a href= "https://github.com/Fliculka/Portfolio2.0#how-the-site-looks">How the site looks</a>
 ## ABOUT
 This project isssss........... MY PORTFOLIO!!!\
 Yes, i have made a portfolio, but it wasn't the best. This isn't an update to the old one, I begun this one completely from scratch, since I never really got attached to the sona / color palette the old one was centered around. It now more fits the "theme" that I use more or less on all socials. 
