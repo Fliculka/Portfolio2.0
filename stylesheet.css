@@ -79,6 +79,14 @@ h2 {
 .firstPage .floatright {
     margin-right: 0px;
 }
+nav .pink {
+    color: #605269;
+    background-color: rgb(246, 135, 178);
+
+    a {
+        color: #605269;
+    }
+}
 
 /* SECOND PAGE
 
