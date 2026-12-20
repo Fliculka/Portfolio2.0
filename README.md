@@ -6,7 +6,7 @@ here be link
 
 ## README CONTENT
 
-[Motivation](README.md##MOTIVATION)
+[Motivation](#MOTIVATION)
 
 ## MOTIVATION
 
