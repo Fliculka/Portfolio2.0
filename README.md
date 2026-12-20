@@ -1,1 +1,9 @@
 # Portfolio2.0
+
+## LINK
+
+here be link
+
+## MOTIVATION
+
+Why did this project happen? Well... TERRA. Aaaand also my old portfolio (that I also did for terra) was quite fugly. This one is a bit simpler, and I like it more. It's also kinda pinker... well oops.
